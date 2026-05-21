@@ -1,0 +1,738 @@
+[
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "GetAllBusbars",
+    "RelativePath": "api/Assets/busbars",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "InsertBusbar",
+    "RelativePath": "api/Assets/busbars",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "busbar",
+        "Type": "NetworkSurvey.Models.Busbar",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "GetBusbarById",
+    "RelativePath": "api/Assets/busbars/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "UpdateBusbar",
+    "RelativePath": "api/Assets/busbars/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "busbar",
+        "Type": "NetworkSurvey.Models.Busbar",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "GetAllCableJoints",
+    "RelativePath": "api/Assets/cablejoints",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "InsertCableJoint",
+    "RelativePath": "api/Assets/cablejoints",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "joint",
+        "Type": "NetworkSurvey.Models.CableJoint",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "UpdateCableJoint",
+    "RelativePath": "api/Assets/cablejoints/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "joint",
+        "Type": "NetworkSurvey.Models.CableJoint",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "GetAllChargingStations",
+    "RelativePath": "api/Assets/chargingstations",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "InsertChargingStation",
+    "RelativePath": "api/Assets/chargingstations",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "station",
+        "Type": "NetworkSurvey.Models.ChargingStation",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "UpdateChargingStation",
+    "RelativePath": "api/Assets/chargingstations/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "station",
+        "Type": "NetworkSurvey.Models.ChargingStation",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "GetAllCSS",
+    "RelativePath": "api/Assets/css",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "InsertCSS",
+    "RelativePath": "api/Assets/css",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "css",
+        "Type": "NetworkSurvey.Models.CSS",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "GetAllCTPTUnits",
+    "RelativePath": "api/Assets/ctptunits",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "InsertCTPTUnit",
+    "RelativePath": "api/Assets/ctptunits",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "unit",
+        "Type": "NetworkSurvey.Models.CTPTUnit",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "UpdateCTPTUnit",
+    "RelativePath": "api/Assets/ctptunits/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "unit",
+        "Type": "NetworkSurvey.Models.CTPTUnit",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "GetAllFPIs",
+    "RelativePath": "api/Assets/fpi",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "InsertFPI",
+    "RelativePath": "api/Assets/fpi",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "fpi",
+        "Type": "NetworkSurvey.Models.FaultPassageIndicator",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "UpdateFPI",
+    "RelativePath": "api/Assets/fpi/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "fpi",
+        "Type": "NetworkSurvey.Models.FaultPassageIndicator",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "GetAllFuses",
+    "RelativePath": "api/Assets/fuses",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "InsertFuse",
+    "RelativePath": "api/Assets/fuses",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "fuse",
+        "Type": "NetworkSurvey.Models.Fuse",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "UpdateFuse",
+    "RelativePath": "api/Assets/fuses/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "fuse",
+        "Type": "NetworkSurvey.Models.Fuse",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "GetAllGenerationPoints",
+    "RelativePath": "api/Assets/generationpoints",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "InsertGenerationPoint",
+    "RelativePath": "api/Assets/generationpoints",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "gp",
+        "Type": "NetworkSurvey.Models.GenerationPoint",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "UpdateGenerationPoint",
+    "RelativePath": "api/Assets/generationpoints/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "gp",
+        "Type": "NetworkSurvey.Models.GenerationPoint",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "GetAllHTCables",
+    "RelativePath": "api/Assets/htcables",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "InsertHTCable",
+    "RelativePath": "api/Assets/htcables",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cable",
+        "Type": "NetworkSurvey.Models.HTCable",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "UpdateHTCable",
+    "RelativePath": "api/Assets/htcables/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "cable",
+        "Type": "NetworkSurvey.Models.HTCable",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "GetAllHTLines",
+    "RelativePath": "api/Assets/htlines",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "InsertHTLine",
+    "RelativePath": "api/Assets/htlines",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "line",
+        "Type": "NetworkSurvey.Models.HTLine",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "UpdateHTLine",
+    "RelativePath": "api/Assets/htlines/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "line",
+        "Type": "NetworkSurvey.Models.HTLine",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "GetAllLightningArrestors",
+    "RelativePath": "api/Assets/lightningarrestors",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "InsertLightningArrestor",
+    "RelativePath": "api/Assets/lightningarrestors",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "arrestor",
+        "Type": "NetworkSurvey.Models.LightningArrestor",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "GetAllLTCables",
+    "RelativePath": "api/Assets/ltcables",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "InsertLTCable",
+    "RelativePath": "api/Assets/ltcables",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cable",
+        "Type": "NetworkSurvey.Models.LTCable",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "GetAllLTLines",
+    "RelativePath": "api/Assets/ltlines",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "InsertLTLine",
+    "RelativePath": "api/Assets/ltlines",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "line",
+        "Type": "NetworkSurvey.Models.LTLine",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "GetAllMeters",
+    "RelativePath": "api/Assets/meters",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "InsertMeter",
+    "RelativePath": "api/Assets/meters",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "meter",
+        "Type": "NetworkSurvey.Models.Meter",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "GetAllPillars",
+    "RelativePath": "api/Assets/pillars",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "InsertPillar",
+    "RelativePath": "api/Assets/pillars",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pillar",
+        "Type": "NetworkSurvey.Models.Pillar",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "GetPillarById",
+    "RelativePath": "api/Assets/pillars/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "GetAllRMUs",
+    "RelativePath": "api/Assets/rmus",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "InsertRMU",
+    "RelativePath": "api/Assets/rmus",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "rmu",
+        "Type": "NetworkSurvey.Models.RingMainUnit",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "GetAllSupportStructures",
+    "RelativePath": "api/Assets/supportstructures",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "InsertSupportStructure",
+    "RelativePath": "api/Assets/supportstructures",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "structure",
+        "Type": "NetworkSurvey.Models.SupportStructure",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "GetAllSwitchAssets",
+    "RelativePath": "api/Assets/switchassets",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "InsertSwitchAsset",
+    "RelativePath": "api/Assets/switchassets",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "asset",
+        "Type": "NetworkSurvey.Models.SwitchAsset",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "GetAllTransformers",
+    "RelativePath": "api/Assets/transformers",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "InsertTransformer",
+    "RelativePath": "api/Assets/transformers",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dt",
+        "Type": "NetworkSurvey.Models.DistributionTransformer",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NetworkSurvey.Controllers.AssetsController",
+    "Method": "UpdateTransformer",
+    "RelativePath": "api/Assets/transformers/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dt",
+        "Type": "NetworkSurvey.Models.DistributionTransformer",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
